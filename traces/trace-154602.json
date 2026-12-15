@@ -1,0 +1,658 @@
+[
+  {
+    "name": "clean_builder:docker-new",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014059,
+    "ts": 1797311515000000
+  },
+  {
+    "name": "clean_builder:docker-new",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014059,
+    "ts": 1797312254000000
+  },
+  {
+    "name": "clean_pipeline:docker-new",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014057,
+    "ts": 1797311026000000
+  },
+  {
+    "name": "clean_pipeline:docker-new",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014057,
+    "ts": 1797311417000000
+  },
+  {
+    "name": "clean_pipeline:gpu",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014056,
+    "ts": 1797311024000000
+  },
+  {
+    "name": "clean_pipeline:gpu",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014056,
+    "ts": 1797311026000000
+  },
+  {
+    "name": "clean_unstable_mr:docker-new",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014055,
+    "ts": 1797311025000000
+  },
+  {
+    "name": "clean_unstable_mr:docker-new",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014055,
+    "ts": 1797311479000000
+  },
+  {
+    "name": "clean_unstable_mr:gpu",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014054,
+    "ts": 1797311023000000
+  },
+  {
+    "name": "clean_unstable_mr:gpu",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014054,
+    "ts": 1797311026000000
+  },
+  {
+    "name": "eic-manifest",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014045,
+    "ts": 1797265021000000
+  },
+  {
+    "name": "eic-manifest",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014045,
+    "ts": 1797266903000000
+  },
+  {
+    "name": "eic-ci-manifest",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014044,
+    "ts": 1797263251000000
+  },
+  {
+    "name": "eic-ci-manifest",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014044,
+    "ts": 1797264812000000
+  },
+  {
+    "name": "eic: [eic_dev_, cuda, default,nightly, cuda_devel, cuda_devel, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014043,
+    "ts": 1797263471000000
+  },
+  {
+    "name": "eic: [eic_dev_, cuda, default,nightly, cuda_devel, cuda_devel, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014043,
+    "ts": 1797265020000000
+  },
+  {
+    "name": "eic: [eic_, tf, default,nightly, cuda_devel, cuda_runtime, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014042,
+    "ts": 1797263252000000
+  },
+  {
+    "name": "eic: [eic_, tf, default,nightly, cuda_devel, cuda_runtime, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014042,
+    "ts": 1797264564000000
+  },
+  {
+    "name": "eic: [eic_, cuda, default,nightly, cuda_devel, cuda_runtime, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014041,
+    "ts": 1797261318000000
+  },
+  {
+    "name": "eic: [eic_, cuda, default,nightly, cuda_devel, cuda_runtime, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014041,
+    "ts": 1797264421000000
+  },
+  {
+    "name": "eic: [eic_, ci_without_acts, nightly, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014040,
+    "ts": 1797261317000000
+  },
+  {
+    "name": "eic: [eic_, ci_without_acts, nightly, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014040,
+    "ts": 1797263566000000
+  },
+  {
+    "name": "eic: [eic_, prod, default, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014039,
+    "ts": 1797261317000000
+  },
+  {
+    "name": "eic: [eic_, prod, default, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014039,
+    "ts": 1797263525000000
+  },
+  {
+    "name": "eic: [eic_, jl, default, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014038,
+    "ts": 1797261317000000
+  },
+  {
+    "name": "eic: [eic_, jl, default, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014038,
+    "ts": 1797263590000000
+  },
+  {
+    "name": "eic: [eic_, dbg, default, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014037,
+    "ts": 1797261316000000
+  },
+  {
+    "name": "eic: [eic_, dbg, default, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014037,
+    "ts": 1797263470000000
+  },
+  {
+    "name": "eic: [eic_, xl, default,nightly, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014036,
+    "ts": 1797261316000000
+  },
+  {
+    "name": "eic: [eic_, xl, default,nightly, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014036,
+    "ts": 1797264150000000
+  },
+  {
+    "name": "eic: [eic_, cvmfs, default,nightly, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014035,
+    "ts": 1797261315000000
+  },
+  {
+    "name": "eic: [eic_, cvmfs, default,nightly, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014035,
+    "ts": 1797263816000000
+  },
+  {
+    "name": "eic-ci: [eic_, ci, default,nightly, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014034,
+    "ts": 1797260811000000
+  },
+  {
+    "name": "eic-ci: [eic_, ci, default,nightly, debian_stable_base, debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014034,
+    "ts": 1797263249000000
+  },
+  {
+    "name": "base-cuda-manifest",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014033,
+    "ts": 1797260761000000
+  },
+  {
+    "name": "base-cuda-manifest",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014033,
+    "ts": 1797261312000000
+  },
+  {
+    "name": "base-manifest",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014032,
+    "ts": 1797260245000000
+  },
+  {
+    "name": "base-manifest",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014032,
+    "ts": 1797260808000000
+  },
+  {
+    "name": "base-cuda: [cuda_runtime, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014031,
+    "ts": 1797259590000000
+  },
+  {
+    "name": "base-cuda: [cuda_runtime, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014031,
+    "ts": 1797260682000000
+  },
+  {
+    "name": "base-cuda: [cuda_devel, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014030,
+    "ts": 1797259589000000
+  },
+  {
+    "name": "base-cuda: [cuda_devel, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014030,
+    "ts": 1797260760000000
+  },
+  {
+    "name": "base: [debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014029,
+    "ts": 1797259589000000
+  },
+  {
+    "name": "base: [debian_stable_base, linux/amd64]",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014029,
+    "ts": 1797260244000000
+  },
+  {
+    "name": "version",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014025,
+    "ts": 1797259138000000
+  },
+  {
+    "name": "version",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014025,
+    "ts": 1797259588000000
+  },
+  {
+    "name": "nvidia-smi",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014024,
+    "ts": 1797259591000000
+  },
+  {
+    "name": "nvidia-smi",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014024,
+    "ts": 1797259594000000
+  },
+  {
+    "name": "status:pending",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154602,
+    "tid": 9014023,
+    "ts": 1797258722000000
+  },
+  {
+    "name": "status:pending",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154602,
+    "tid": 9014023,
+    "ts": 1797259136000000
+  },
+  {
+    "name": "benchmarks:generator:success",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154607,
+    "tid": 9014501,
+    "ts": 1797310010000000
+  },
+  {
+    "name": "benchmarks:generator:success",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154607,
+    "tid": 9014501,
+    "ts": 1797310400000000
+  },
+  {
+    "name": "deploy_results",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154607,
+    "tid": 9014500,
+    "ts": 1797309611000000
+  },
+  {
+    "name": "deploy_results",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154607,
+    "tid": 9014500,
+    "ts": 1797310007000000
+  },
+  {
+    "name": "collect_results:afterburner",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154607,
+    "tid": 9014499,
+    "ts": 1797309217000000
+  },
+  {
+    "name": "collect_results:afterburner",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154607,
+    "tid": 9014499,
+    "ts": 1797309608000000
+  },
+  {
+    "name": "collect_results:pythia8",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154607,
+    "tid": 9014498,
+    "ts": 1797309214000000
+  },
+  {
+    "name": "collect_results:pythia8",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154607,
+    "tid": 9014498,
+    "ts": 1797309607000000
+  },
+  {
+    "name": "bench:afterburner",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154607,
+    "tid": 9014497,
+    "ts": 1797307737000000
+  },
+  {
+    "name": "bench:afterburner",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154607,
+    "tid": 9014497,
+    "ts": 1797308480000000
+  },
+  {
+    "name": "bench:pythia8",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154607,
+    "tid": 9014496,
+    "ts": 1797307737000000
+  },
+  {
+    "name": "bench:pythia8",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154607,
+    "tid": 9014496,
+    "ts": 1797308363000000
+  },
+  {
+    "name": "common:setup",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154607,
+    "tid": 9014495,
+    "ts": 1797307415000000
+  },
+  {
+    "name": "common:setup",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154607,
+    "tid": 9014495,
+    "ts": 1797307736000000
+  },
+  {
+    "name": "benchmarks:generator:pending",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154607,
+    "tid": 9014494,
+    "ts": 1797305185000000
+  },
+  {
+    "name": "benchmarks:generator:pending",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154607,
+    "tid": 9014494,
+    "ts": 1797305542000000
+  },
+  {
+    "name": "benchmarks:generator:success",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154608,
+    "tid": 9014510,
+    "ts": 1797310586000000
+  },
+  {
+    "name": "benchmarks:generator:success",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154608,
+    "tid": 9014510,
+    "ts": 1797311021000000
+  },
+  {
+    "name": "deploy_results",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154608,
+    "tid": 9014509,
+    "ts": 1797310181000000
+  },
+  {
+    "name": "deploy_results",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154608,
+    "tid": 9014509,
+    "ts": 1797310584000000
+  },
+  {
+    "name": "collect_results:afterburner",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154608,
+    "tid": 9014508,
+    "ts": 1797309817000000
+  },
+  {
+    "name": "collect_results:afterburner",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154608,
+    "tid": 9014508,
+    "ts": 1797310179000000
+  },
+  {
+    "name": "collect_results:pythia8",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154608,
+    "tid": 9014507,
+    "ts": 1797309691000000
+  },
+  {
+    "name": "collect_results:pythia8",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154608,
+    "tid": 9014507,
+    "ts": 1797310068000000
+  },
+  {
+    "name": "bench:afterburner",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154608,
+    "tid": 9014506,
+    "ts": 1797309220000000
+  },
+  {
+    "name": "bench:afterburner",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154608,
+    "tid": 9014506,
+    "ts": 1797309816000000
+  },
+  {
+    "name": "bench:pythia8",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154608,
+    "tid": 9014505,
+    "ts": 1797309220000000
+  },
+  {
+    "name": "bench:pythia8",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154608,
+    "tid": 9014505,
+    "ts": 1797309691000000
+  },
+  {
+    "name": "common:setup",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154608,
+    "tid": 9014504,
+    "ts": 1797307436000000
+  },
+  {
+    "name": "common:setup",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154608,
+    "tid": 9014504,
+    "ts": 1797307762000000
+  },
+  {
+    "name": "benchmarks:generator:pending",
+    "cat": "PERF",
+    "ph": "B",
+    "pid": 154608,
+    "tid": 9014503,
+    "ts": 1797305185000000
+  },
+  {
+    "name": "benchmarks:generator:pending",
+    "cat": "PERF",
+    "ph": "E",
+    "pid": 154608,
+    "tid": 9014503,
+    "ts": 1797305542000000
+  }
+]
